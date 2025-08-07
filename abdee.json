@@ -1,0 +1,27 @@
+[
+  {
+    "parameters": {
+      "authentication": "none",
+      "requestMethod": "GET",
+      "url": "https://api.elevenlabs.io/v1/speech/audio-stream/your-file.mp3",
+      "responseFormat": "file",
+      "outputPropertyName": "data"
+    },
+    "id": "DownloadAudio",
+    "name": "Download Audio",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 1,
+    "position": [300, 300]
+  },
+  {
+    "parameters": {
+      "fileName": "/tmp/output.mp3",
+      "dataPropertyName": "data"
+    },
+    "id": "SaveFile",
+    "name": "Save MP3",
+    "type": "n8n-nodes-base.writeBinaryFile",
+    "typeVersion": 1,
+    "position": [500, 300]
+  }
+]
